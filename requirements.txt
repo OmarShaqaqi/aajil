@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+seaborn
+openpyxl
+ipykernel
+langid
+sentence-transformers
+umap-learn 
+hdbscan 
+scikit-learn
+umap-learn
